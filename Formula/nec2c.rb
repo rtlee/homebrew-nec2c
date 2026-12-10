@@ -5,6 +5,12 @@ class Nec2c < Formula
   sha256 "73cb820c2d00abb97e5d43819a12ebc49729df639557e911fb65df0c094d9231"
   license "GPL-3.0-or-later"
 
+  bottle do
+    root_url "https://github.com/rtlee/homebrew-nec2c/releases/download/nec2c-1.3.3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "e163bb3ad4e49841db382e123c18f38eb8b124417b54179022e0550af4ea4eb5"
+    sha256 cellar: :any,                 x86_64_linux: "705bd5694dfbb9c33044ee0c4e265fa39ed9c42dc416e7384794299fe9558aa8"
+  end
+
   depends_on "autoconf" => :build
   depends_on "automake" => :build
 
